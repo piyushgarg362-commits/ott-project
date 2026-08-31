@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        IMAGE_NAME = 'your-dockerhub-username/jenkins-maven-docker'
+        IMAGE_NAME = 'your-dockerhub-admin/jenkins-maven-docker'
     }
 
     stages {
