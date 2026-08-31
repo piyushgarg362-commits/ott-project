@@ -1,0 +1,21 @@
+jenkins-maven-docker/
+│
+├── src/
+│   ├── main/
+│   │   └── java/
+│   │       └── com/
+│   │           └── devops/
+│   │               └── App.java
+│   │
+│   └── test/
+│       └── java/
+│           └── com/
+│               └── devops/
+│                   └── AppTest.java
+│
+├── Jenkinsfile
+├── pom.xml
+├── Dockerfile
+├── docker-compose.yml
+├── .gitignore
+└── README.md
